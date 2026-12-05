@@ -1,10 +1,4 @@
 const ARR_LINKS = [
-  { page: "js-function", theme: "js", title: "✅ Function" },
-  { page: "js-class", theme: "js", title: "✅ Class" },
-  { page: "js-web-api", theme: "js", title: "✅ Web API" },
-  [],
-  { page: "formik", theme: "react", title: "✅ Formik" },
-  [],
   { page: "redux", theme: "react", title: "✅ Redux" },
   { page: "react-redux", theme: "react", title: "React Redux" },
   { page: "redux-toolkit", theme: "react", title: "✅ Redux Toolkit" },
