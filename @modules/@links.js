@@ -1,6 +1,4 @@
 const ARR_LINKS = [
-  { page: "redux-toolkit", theme: "react", title: "✅ Redux Toolkit" },
-  { page: "redux-saga", theme: "react", title: "✅ Redux Saga" },
   { page: "next-js", theme: "react", title: "✅ Next.js" },
   { page: "reactflow", theme: "secondary", title: "✅ React Flow" },
   [],
