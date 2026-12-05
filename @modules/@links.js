@@ -1,9 +1,5 @@
 const ARR_LINKS = [
-  { page: "next-js", theme: "react", title: "✅ Next.js" },
-  { page: "reactflow", theme: "secondary", title: "✅ React Flow" },
-  [],
   { page: "typescript", theme: "tech", title: "✅ TypeScript" },
-  { page: "linters", theme: "tech", title: "✅ Linters" },
   { page: "git", theme: "tech", title: "✅ Git" },
   [],
   { page: "testing", theme: "primary", title: "Тестирование" },
